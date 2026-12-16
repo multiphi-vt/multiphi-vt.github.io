@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MultiPhi Multifidelity Group</title>
+<meta name="claude:search" content="Website for a university research group in applied mathematics working on reduced order models and multifidelity methods. Visitors read about research themes with representative papers, funded projects, people, a filterable publication list, news and openings. Crimson, orange and white academic site with a layered-mesh emblem.">
+<meta name="description" content="MultiPhi is a research group at Virginia Tech focused on the mathematical foundations, development, analysis, and application of reduced order models and multifidelity methods for complex systems.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15090b);--soft:light-dark(#f6f2f0,#211215);--ink:light-dark(#221f20,#f3ecea);--mute:light-dark(#5a5355,#c4b8b7);--line:light-dark(#e5dedc,#3a2a2c);--crim:light-dark(#82030F,#ff7682);--org:light-dark(#b85700,#ffa24a);--band:#82030F}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.1;margin:0}
+h2{font-size:clamp(30px,4vw,44px);color:var(--crim);margin-bottom:12px}
+a{color:var(--crim);text-underline-offset:3px}a:hover{color:var(--org)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:76px 0}html{scroll-padding-top:142px;scroll-behavior:smooth}
+.lede{color:var(--mute);max-width:68ch;margin:0 0 36px;font-size:17px}
+.alt{background:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 93%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:8px}
+.brand img{height:116px;width:auto;display:block;background:#fff;border-radius:10px;padding:4px 8px}
+@media (max-width:700px){.brand img{height:76px}}
+nav{display:flex;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 11px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:var(--soft);color:var(--crim)}
+nav a.cta{background:var(--band);color:#fff;margin-left:6px}nav a.cta:hover{background:#a5061b;color:#fff}
+</style>
+<header>
+<div class="wrap">
+<a class="brand" href="#top" aria-label="MultiPhi home"><img src="assets/logo.png" alt="MultiPhi Multifidelity Group" width="357" height="116"></a>
+<nav aria-label="Main">
+<a href="#research">Research</a><a href="#projects">Projects</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#news">News</a><a class="cta" href="#join">Join us</a>
+</nav>
+</div>
+</header>
+
+<style>
+.hero{padding:60px 0 68px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:center}
+.kick{font-weight:700;color:var(--org);margin:0 0 12px}
+.hero h1{font-size:clamp(36px,5vw,54px);margin-bottom:20px}
+.hero p.sub{font-size:18px;color:var(--mute);max-width:56ch;margin:0 0 28px}
+.hero figure{margin:0;background:#fff;border-radius:28px;padding:22px;box-shadow:0 20px 50px -30px rgba(130,3,15,.45)}
+.hero figure img,.hero figure video{width:100%;height:auto;display:block}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--band);color:#fff}
+.btn:hover{background:#a5061b;color:#fff}
+.btn.ghost{background:transparent;color:var(--crim);border:2px solid var(--crim)}
+.btn.ghost:hover{background:var(--soft)}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero figure{order:-1;max-width:440px}}
+</style>
+<section class="hero" id="top">
+<div class="wrap">
+<div>
+<p class="kick">Department of Mathematics · Virginia Tech</p>
+<h1>From Mathematical Foundations to Computational Innovation</h1>
+<p class="sub">MultiPhi, led by Professor <a href="https://sites.google.com/view/iliescu/">Traian Iliescu</a>, is a research group at Virginia Tech focused on the mathematical foundations, development, analysis, and application of reduced order models and multifidelity methods for complex systems. Our research integrates mathematical theory, algorithm development, and numerical experimentation to advance the accuracy, reliability, and computational efficiency of predictive models, with applications ranging from fluid mechanics to biomechanics.</p>
+<div class="btns"><a class="btn" href="#research">Explore our research</a><a class="btn ghost" href="#join">Openings</a></div>
+</div>
+<figure><video class="anim" src="assets/emblem-anim.mp4" poster="assets/emblem-anim-poster.jpg" autoplay muted loop playsinline width="960" height="1008" aria-label="Animation: basis functions rise on three stacked meshes, from the coarse mesh to the fine mesh"></video></figure>
+</div>
+</section>
+
+<style>
+.fid{background:var(--band);color:#fff;padding:56px 0}
+.fid h2{color:#fff;font-size:clamp(26px,3.4vw,36px)}
+.fid p{color:#f3d6d9;max-width:70ch;margin:0 0 28px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:s}
+.step{background:rgba(255,255,255,.08);border-radius:16px;padding:20px;position:relative}
+.step b{display:block;font:800 20px Montserrat,sans-serif;margin-bottom:6px}
+.step small{color:#f3d6d9;font-size:14.5px;display:block}
+.bar{display:grid;grid-template-columns:62px minmax(0,1fr);align-items:center;gap:8px;font-size:13px;color:#f3d6d9;margin-top:10px}
+.bar span{height:8px;border-radius:4px;background:rgba(255,255,255,.18);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#F57C00,#FFC93C)}
+@media (max-width:700px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="fid" aria-labelledby="fid-h">
+<div class="wrap">
+<h2 id="fid-h">Why multifidelity?</h2>
+<p>A single high-fidelity simulation can take hours or days. We combine models of different cost and accuracy so that each does what it does best: inexpensive models explore, accurate models correct.</p>
+<div class="steps">
+<div class="step"><b>Learned surrogates</b><small>PINNs and other data-driven models.</small><div class="bar">Speed<span><i style="width:95%"></i></span></div><div class="bar">Accuracy<span><i style="width:35%"></i></span></div></div>
+<div class="step"><b>Reduced order models</b><small>Galerkin ROMs with closure and correction terms.</small><div class="bar">Speed<span><i style="width:72%"></i></span></div><div class="bar">Accuracy<span><i style="width:70%"></i></span></div></div>
+<div class="step"><b>Full order models</b><small>Finite element and finite volume simulations.</small><div class="bar">Speed<span><i style="width:12%"></i></span></div><div class="bar">Accuracy<span><i style="width:98%"></i></span></div></div>
+</div>
+</div>
+</section>
+
+
+<style>
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.th{border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.th .tag{font-size:13.5px;font-weight:700;color:var(--org)}
+.th h3{font-size:21px}
+.th p{margin:0;color:var(--mute);font-size:15.5px}
+.th ul{margin:6px 0 0;padding:14px 0 0;border-top:1px solid var(--line);list-style:none;font-size:14.5px;display:grid;gap:6px}
+.th ul li::before{content:"Representative work: ";color:var(--mute)}
+.th.wide{grid-column:1/-1}
+@media (max-width:760px){.themes{grid-template-columns:1fr}}
+</style>
+<section id="research">
+<div class="wrap">
+<h2>Research</h2>
+<p class="lede">Our work sits between numerical analysis and scientific machine learning.</p>
+<div class="themes">
+<article class="th"><span class="tag">Closure modeling and numerical stabilization</span><h3>ROMs for turbulent flows</h3><p>Spatial and spectral filtering, variational multiscale and data-driven correction ROMs that model the interaction between resolved and unresolved scales, with rigorous error estimates and practical parameter scalings.</p><ul><li><a href="https://arxiv.org/abs/2002.06457">Data-driven variational multiscale ROMs</a></li><li><a href="https://arxiv.org/abs/2106.14954">On closures for ROMs (review)</a></li><li><a href="https://doi.org/10.1080/10618562.2020.1723556">DDC-ROMs for the quasi-geostrophic equations</a></li></ul></article>
+<article class="th"><span class="tag">Multifidelity modeling and scientific ML</span><h3>Combining models and solvers</h3><p>Frameworks that couple full order models, reduced order models and neural networks, using classical projection wherever possible and data only where it is needed.</p><ul><li><a href="https://par.nsf.gov/servlets/purl/10436720">Physics guided machine learning for VMS-ROM</a></li><li><a href="https://arxiv.org/abs/2207.10531">Hybrid data-driven closure strategies</a></li></ul></article>
+<article class="th"><span class="tag">Domain decomposition</span><h3>Two-level DD-ROMs</h3><p>Overlapping Schwarz methods with coarse spaces that couple finite element and reduced order models across subdomains (FEM-ROM-ROM), for problems too large for a single global ROM.</p><ul><li><a href="https://arxiv.org/abs/2612.18708">A two-level domain decomposition reduced order model (arXiv, 2026)</a></li></ul></article>
+<article class="th"><span class="tag">Biomedical applications</span><h3>Soft tissue mechanics</h3><p>Finite element models, reduced order models and machine learning surrogates for the mechanics of soft tissues, developed with Raffaella De Vita's group in the NIH project on hormone-regulated vaginal tissue remodeling.</p><ul><li><a href="https://doi.org/10.1007/s10439-026-04055-3">Machine learning prediction of vaginal tissue tears (Annals of Biomedical Engineering, 2026)</a></li><li><a href="https://par.nsf.gov/servlets/purl/10475877">Galerkin and machine learning ROMs for vaginal deformations</a></li></ul></article>
+<article class="th wide"><span class="tag">Tensor methods</span><h3>Tensor-based reduced order models</h3><p>Tensor decompositions (Tucker/HOSVD and tensor trains) combined with hyper-reduction (DEIM) for reduced order models of high-dimensional parametric problems.</p></article>
+</div>
+</div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.pj{background:var(--bg);border-radius:20px;padding:26px;border-left:6px solid var(--band)}
+.pj .who{font-size:13.5px;font-weight:700;color:var(--org)}
+.pj h3{font-size:20px;margin:6px 0 8px}
+.pj p{margin:0;color:var(--mute);font-size:15.5px}
+.pj.todo{border-left-color:var(--line);border-style:dashed;border-width:1px 1px 1px 6px;border-color:var(--line)}
+</style>
+<section id="projects" class="alt">
+<div class="wrap">
+<h2>Projects and funding</h2>
+<p class="lede">Current projects and the agencies that support them.</p>
+<div class="proj">
+<article class="pj"><span class="who">National Institutes of Health · with Raffaella De Vita's group</span><h3>Data-driven computational approaches for hormone-regulated vaginal tissue remodeling across the lifespan</h3><p>Combining biomechanics experiments, finite element modeling and data-driven methods to understand how vaginal tissue adapts to hormonal changes. MultiPhi leads the computational platform (Aim 3): finite element models, reduced order models and machine learning surrogates with uncertainty propagation, so that simulations that take hours can run in seconds.</p></article>
+<article class="pj todo"><span class="who">Funding agency</span><h3>Add other current grants here</h3><p>Project title, agency, years, and one sentence on its goal.</p></article>
+</div>
+</div>
+</section>
+
+<style>
+.grp{margin-bottom:34px}
+.grp h3{font-size:16px;color:var(--mute);font-family:Inter,sans-serif;font-weight:700;margin-bottom:14px}
+.ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.p{border-radius:18px;padding:22px;border:1px solid var(--line);display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start}
+.av{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font:800 21px Montserrat,sans-serif;color:#fff;background:var(--band)}
+.p b{display:block;font-size:17px}.p b a{color:var(--ink);text-decoration-color:var(--org)}.p b a:hover{color:var(--crim)}
+.p .role{color:var(--org);font-weight:600;font-size:14px}
+.p small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.team{margin:0 0 40px}.team img{width:100%;height:auto;display:block;border-radius:20px;max-height:520px;object-fit:cover}.team figcaption{font-size:14.5px;color:var(--mute);margin-top:10px}
+.p.open{border-style:dashed}.p.open .av{background:transparent;color:var(--crim);border:2px dashed var(--crim)}
+</style>
+<section id="people">
+<div class="wrap">
+<h2>People</h2>
+<p class="lede">Faculty, researchers, students and alumni of the group.</p>
+<figure class="team"><img src="assets/group-lunch.jpg" alt="Five group members seated around a wooden table at a restaurant, in front of a mural of green mountains" width="1320" height="984" loading="lazy"><figcaption>Group lunch, fall 2026. From left: Siqi Li, Vlad Nita, Traian Iliescu, Md Rezwan Bin Mizan, Kaiwen Fu.</figcaption></figure>
+<div class="grp"><h3>Faculty</h3><div class="ppl">
+<div class="p"><div class="av" aria-hidden="true">TI</div><div><b><a href="https://sites.google.com/view/iliescu/">Traian Iliescu</a></b><span class="role">Professor, group lead</span></div></div>
+</div></div>
+<div class="grp"><h3>Postdoctoral researchers</h3><div class="ppl">
+<div class="p"><div class="av" aria-hidden="true">RM</div><div><b><a href="https://rezwanbinmizan.github.io/">Md Rezwan Bin Mizan</a></b><span class="role">Postdoctoral Associate, first year</span></div></div>
+</div></div>
+<div class="grp"><h3>Graduate students</h3><div class="ppl">
+<div class="p"><div class="av" aria-hidden="true">KF</div><div><b>Kaiwen Fu</b><span class="role">PhD student, second year</span></div></div>
+<div class="p"><div class="av" aria-hidden="true">VN</div><div><b>Vlad Nita</b><span class="role">PhD student, first year</span></div></div>
+</div></div>
+<div class="grp"><h3>Undergraduate researchers</h3><div class="ppl">
+<div class="p"><div class="av" aria-hidden="true">SL</div><div><b>Siqi Li</b><span class="role">Undergraduate student</span></div></div>
+</div></div>
+<div class="grp"><h3>Alumni</h3><div class="ppl">
+<div class="p open"><div class="av" aria-hidden="true">+</div><div><b>Add alumni</b><span class="role">Former role, years</span><small>Where they are now.</small></div></div>
+</div></div>
+</div>
+</section>
+
+<style>
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chips button{font:600 14.5px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--band);border-color:var(--band);color:#fff}
+.chips button:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+.pubs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.pubs li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.yr{font:800 18px Montserrat,sans-serif;color:var(--org)}
+.pubs b{display:block}
+.pubs .au{color:var(--mute);font-size:15px}
+.pubs .lk{display:flex;gap:14px;font-size:14.5px;font-weight:600;margin-top:4px}
+.more{margin-top:20px;font-size:15px;color:var(--mute)}
+</style>
+<section id="publications" class="alt">
+<div class="wrap">
+<h2>Publications</h2>
+<p class="lede">Selected papers by group members, filterable by theme.</p>
+<div class="chips" role="group" aria-label="Filter by theme" id="chips"></div>
+<ul class="pubs" id="pubs"></ul>
+<p class="more">Full list: <a href="https://www.math.vt.edu/content/dam/math_vt_edu/cv-folder/iliescu-traian.pdf">Traian Iliescu's CV</a>.</p>
+</div>
+</section>
+
+<style>
+.news{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.news li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.news time{font-weight:700;color:var(--org)}
+@media (max-width:560px){.news li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section id="news">
+<div class="wrap">
+<h2>News</h2>
+<p class="lede">Papers, talks, awards and new members.</p>
+<ul class="news">
+<li><time datetime="2026-12">December 2026</time><span>The MultiPhi Multifidelity Group launches its new logo and website.</span></li>
+<li><time datetime="2026-12-12">December 12, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2612.18708">"A Two-Level Domain Decomposition Reduced Order Model"</a> by Md Rezwan Bin Mizan, Kaiwen Fu, Raffaella De Vita, and Traian Iliescu is now on arXiv.</span></li>
+<li><time datetime="2026-10-13">October 2026</time><span>Md Rezwan Bin Mizan joins the group as a postdoctoral associate on October 13, after completing his PhD in Mathematics at the University of Houston.</span></li>
+<li><time>Month Year</time><span>Add news here: new papers, invited talks, awards, visitors, new members.</span></li>
+</ul>
+</div>
+</section>
+
+<style>
+.join{background:var(--band);color:#fff}
+.join h2{color:#fff}
+.join .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px}
+.join p,.join li{color:#f3d6d9}
+.join ul{padding-left:20px;margin:0 0 20px}
+.join a{color:#fff}
+.card{background:#fff;color:#221f20;border-radius:20px;padding:26px}
+.card b{color:#82030F;font-family:Montserrat,sans-serif;font-size:19px}
+.card address{font-style:normal;line-height:1.75;margin-top:10px}
+.card a{color:#82030F}
+@media (max-width:780px){.join .wrap{grid-template-columns:1fr}}
+</style>
+<section id="join" class="join">
+<div class="wrap">
+<div>
+<h2>Join us</h2>
+<p>We welcome students and researchers with a background in applied mathematics, engineering, physics or computer science who enjoy both proofs and computation.</p>
+<ul>
+<li><b>Prospective PhD students:</b> apply to the Virginia Tech Mathematics PhD program and mention MultiPhi in your statement.</li>
+<li><b>Postdocs and visitors:</b> email a CV and a short description of your interests.</li>
+<li><b>Undergraduates:</b> research projects are available; get in touch.</li>
+</ul>
+</div>
+<div class="card" id="contact">
+<b>Contact</b>
+<address>Traian Iliescu<br>Department of Mathematics, Virginia Tech<br>460 McBryde Hall, 225 Stanger Street<br>Blacksburg, VA 24061<br>Email: <a href="mailto:iliescu@vt.edu">iliescu@vt.edu</a></address>
+</div>
+</div>
+</section>
+
+<style>
+footer{background:#5e020b;color:#f3d6d9;padding:26px 0;font-size:14.5px}
+footer .wrap{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff}
+footer img{height:40px;border-radius:9px}
+</style>
+<footer>
+<div class="wrap">
+<img src="assets/icon.png" alt="" width="40" height="40">
+<span>© 2026 MultiPhi Multifidelity Group · Department of Mathematics · <a href="https://math.vt.edu">Virginia Tech</a></span>
+</div>
+</footer>
+
+<script>
+{
+if(matchMedia("(prefers-reduced-motion: reduce)").matches){for(const v of document.querySelectorAll("video.anim")){v.removeAttribute("autoplay");v.pause()}}
+
+const P=[
+{y:2026,t:"A two-level domain decomposition reduced order model",a:"M. R. B. Mizan, K. Fu, R. De Vita, T. Iliescu",v:"arXiv:2612.18708",k:"dd",l:[["arXiv","https://arxiv.org/abs/2612.18708"],["PDF","https://arxiv.org/pdf/2612.18708"]]},
+{y:2026,t:"Machine learning prediction of vaginal tissue tears using finite element simulations informed by planar biaxial testing",a:"Zakeri, Krometis, T. Iliescu, R. De Vita",v:"Annals of Biomedical Engineering 54, 3155–3174",k:"bio",l:[["Paper","https://doi.org/10.1007/s10439-026-04055-3"]]},
+{y:2025,t:"Residual-based data-driven variational multiscale reduced order models for parameter-dependent problems",a:"B. Koc, S. Rubino, T. Chacón Rebollo, T. Iliescu",v:"Computational and Applied Mathematics 44, 308",k:"closure",l:[["Paper","https://doi.org/10.1007/s40314-025-03273-0"]]},
+{y:2023,t:"Physics guided machine learning for variational multiscale reduced order modeling",a:"S. E. Ahmed, O. San, A. Rasheed, T. Iliescu, A. Veneziani",v:"SIAM Journal on Scientific Computing",k:"ml",l:[["PDF","https://par.nsf.gov/servlets/purl/10436720"]]},
+{y:2023,t:"Hybrid data-driven closure strategies for reduced order modeling",a:"A. Ivagnes, G. Stabile, A. Mola, T. Iliescu, G. Rozza",v:"Applied Mathematics and Computation 448, 127920",k:"ml",l:[["arXiv","https://arxiv.org/abs/2207.10531"]]},
+{y:2021,t:"On closures for reduced order models: A spectrum of first-principle to machine-learned avenues",a:"S. E. Ahmed, S. Pawar, O. San, A. Rasheed, T. Iliescu, B. R. Noack",v:"Physics of Fluids 33, 091301",k:"closure",l:[["arXiv","https://arxiv.org/abs/2106.14954"]]},
+{y:2021,t:"Data-driven variational multiscale reduced order models",a:"C. Mou, B. Koc, O. San, L. G. Rebholz, T. Iliescu",v:"Computer Methods in Applied Mechanics and Engineering 373, 113470",k:"closure",l:[["arXiv","https://arxiv.org/abs/2002.06457"]]},
+{y:2020,t:"Data-driven correction reduced order models for the quasi-geostrophic equations: a numerical investigation",a:"C. Mou, H. Liu, D. R. Wells, T. Iliescu",v:"International Journal of Computational Fluid Dynamics 34(2), 147–159",k:"closure",l:[["Paper","https://doi.org/10.1080/10618562.2020.1723556"]]}
+];
+const T=[["all","All"],["closure","Closure modeling and numerical stabilization"],["ml","Multifidelity modeling and scientific ML"],["dd","Domain decomposition"],["bio","Biomedical"]];
+let cur="all";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const chips=document.getElementById("chips"),list=document.getElementById("pubs");
+function draw(){
+chips.innerHTML=T.map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k===cur}">${n}</button>`).join("");
+const rows=P.filter(p=>cur==="all"||p.k===cur);
+list.innerHTML=rows.length?rows.map(p=>`<li><span class="yr">${p.y}</span><div><b>${esc(p.t)}</b><span class="au">${esc(p.a)}. <i>${esc(p.v)}</i>.</span>${p.l.length?`<div class="lk">`:``}${p.l.map(([n,u])=>`<a href="${esc(u)}">${n}</a>`).join("")}${p.l.length?`</div>`:``}</div></li>`).join(""):`<li><span class="yr">—</span><div><b>No papers listed for this theme yet.</b></div></li>`;
+}
+chips.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;draw();chips.querySelector(`[data-k="${cur}"]`).focus()});
+draw();
+}
+</script>
+</body>
+</html>
