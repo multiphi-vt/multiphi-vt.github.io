@@ -69,7 +69,7 @@ nav a.cta{background:var(--band);color:#fff;margin-left:6px}nav a.cta:hover{back
 <p class="sub">MultiPhi, led by Professor <a href="https://sites.google.com/view/iliescu/">Traian Iliescu</a>, is a research group at Virginia Tech focused on the mathematical foundations, development, analysis, and application of reduced order models and multifidelity methods for complex systems. Our research integrates mathematical theory, algorithm development, and numerical experimentation to advance the accuracy, reliability, and computational efficiency of predictive models, with applications ranging from fluid mechanics to biomechanics.</p>
 <div class="btns"><a class="btn" href="#research">Explore our research</a><a class="btn ghost" href="#join">Openings</a></div>
 </div>
-<figure><video class="anim" src="assets/emblem-anim.mp4" poster="assets/emblem-anim-poster.jpg" autoplay muted loop playsinline width="960" height="1008" aria-label="Animation: basis functions rise on three stacked meshes, from the coarse mesh to the fine mesh"></video></figure>
+<figure><video class="anim" data-fallback="assets/emblem-anim.webp" src="assets/emblem-anim.mp4" poster="assets/emblem-anim-poster.jpg" autoplay muted loop playsinline width="960" height="1008" aria-label="Animation: basis functions rise on three stacked meshes, from the coarse mesh to the fine mesh"></video></figure>
 </div>
 </section>
 
@@ -266,7 +266,13 @@ footer img{height:40px;border-radius:9px}
 
 <script>
 {
-if(matchMedia("(prefers-reduced-motion: reduce)").matches){for(const v of document.querySelectorAll("video.anim")){v.removeAttribute("autoplay");v.pause()}}
+for(const v of document.querySelectorAll("video.anim")){
+const swap=()=>{if(!v.isConnected)return;const im=new Image();im.src=v.dataset.fallback;im.alt=v.getAttribute("aria-label")||"";im.width=v.width;im.height=v.height;im.style.cssText="width:100%;height:auto;display:block";v.replaceWith(im)};
+v.muted=true;
+const p=v.play();
+if(p&&p.catch)p.catch(swap);
+setTimeout(()=>{if(v.paused)swap()},2500);
+}
 
 const P=[
 {y:2026,t:"A two-level domain decomposition reduced order model",a:"M. R. B. Mizan, K. Fu, R. De Vita, T. Iliescu",v:"arXiv:2612.18708",k:"dd",l:[["arXiv","https://arxiv.org/abs/2612.18708"],["PDF","https://arxiv.org/pdf/2612.18708"]]},
