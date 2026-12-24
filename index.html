@@ -114,6 +114,17 @@ nav a.cta{background:var(--band);color:#fff;margin-left:6px}nav a.cta:hover{back
 <div class="wrap">
 <h2>Research</h2>
 <p class="lede">Our work sits between numerical analysis and scientific machine learning.</p>
+<style>
+.book{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--band);color:#fff;border-radius:20px;padding:26px 28px;margin-bottom:22px}
+.book .tag{font-size:13.5px;font-weight:700;color:#FFC93C}
+.book h3{font-size:22px;margin:6px 0 6px;color:#fff}
+.book p{margin:0;color:#f3d6d9;font-size:15.5px}
+.book a.btn{background:#fff;color:#82030F;white-space:nowrap}
+.book a.btn:hover{background:#ffe9d2;color:#82030F}
+@media (max-width:700px){.book{grid-template-columns:1fr}}
+</style>
+<article class="book"><div><span class="tag">New book in preparation</span><h3>Galerkin Reduced Order Models for Incompressible Flows</h3><p>Omer San, Changhong Mou, Francesco Ballarin, and Traian Iliescu. The first two chapters, which introduce the subject and lay the foundations for the rest of the book, are now available online.</p></div><a class="btn" href="https://www.groms4iflows.org/">Read the chapters</a></article>
+
 <div class="themes">
 <article class="th"><span class="tag">Closure modeling and numerical stabilization</span><h3>ROMs for turbulent flows</h3><p>Spatial and spectral filtering, variational multiscale and data-driven correction ROMs that model the interaction between resolved and unresolved scales, with rigorous error estimates and practical parameter scalings.</p><ul><li><a href="https://arxiv.org/abs/2002.06457">Data-driven variational multiscale ROMs</a></li><li><a href="https://arxiv.org/abs/2106.14954">On closures for ROMs (review)</a></li><li><a href="https://doi.org/10.1080/10618562.2020.1723556">DDC-ROMs for the quasi-geostrophic equations</a></li></ul></article>
 <article class="th"><span class="tag">Multifidelity modeling and scientific ML</span><h3>Combining models and solvers</h3><p>Frameworks that couple full order models, reduced order models and neural networks, using classical projection wherever possible and data only where it is needed.</p><ul><li><a href="https://par.nsf.gov/servlets/purl/10436720">Physics guided machine learning for VMS-ROM</a></li><li><a href="https://arxiv.org/abs/2207.10531">Hybrid data-driven closure strategies</a></li></ul></article>
@@ -170,8 +181,7 @@ nav a.cta{background:var(--band);color:#fff;margin-left:6px}nav a.cta:hover{back
 <div class="p"><div class="av" aria-hidden="true">KF</div><div><b>Kaiwen Fu</b><span class="role">PhD student, second year</span></div></div>
 <div class="p"><div class="av" aria-hidden="true">VN</div><div><b>Vlad Nita</b><span class="role">PhD student, first year</span></div></div>
 </div></div>
-<div class="grp"><h3>Undergraduate researchers</h3><div class="ppl">
-<div class="p"><div class="av" aria-hidden="true">SL</div><div><b>Siqi Li</b><span class="role">Undergraduate student</span></div></div>
+
 </div></div>
 
 </div></div>
@@ -212,6 +222,7 @@ nav a.cta{background:var(--band);color:#fff;margin-left:6px}nav a.cta:hover{back
 <h2>News</h2>
 <p class="lede">Papers, talks, awards and new members.</p>
 <ul class="news">
+<li><time datetime="2026-12">December 2026</time><span>The first two chapters of the book <a href="https://www.groms4iflows.org/"><i>Galerkin Reduced Order Models for Incompressible Flows</i></a> by Omer San, Changhong Mou, Francesco Ballarin, and Traian Iliescu are now available online.</span></li>
 <li><time datetime="2026-12">December 2026</time><span>The MultiPhi Multifidelity Group launches its new logo and website.</span></li>
 <li><time datetime="2026-12-12">December 12, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2612.18708">"A Two-Level Domain Decomposition Reduced Order Model"</a> by Md Rezwan Bin Mizan, Kaiwen Fu, Raffaella De Vita, and Traian Iliescu is now on arXiv.</span></li>
 <li><time datetime="2026-10-13">October 2026</time><span>Md Rezwan Bin Mizan joins the group as a postdoctoral associate on October 13, after completing his PhD in Mathematics at the University of Houston.</span></li>
@@ -246,7 +257,7 @@ nav a.cta{background:var(--band);color:#fff;margin-left:6px}nav a.cta:hover{back
 </div>
 <div class="card" id="contact">
 <b>Contact</b>
-<address>Traian Iliescu<br>Department of Mathematics, Virginia Tech<br>460 McBryde Hall, 225 Stanger Street<br>Blacksburg, VA 24061<br>Email: <a href="mailto:iliescu@vt.edu">iliescu@vt.edu</a></address>
+<address>Traian Iliescu<br>Department of Mathematics, Virginia Tech<br>406 McBryde Hall, 225 Stanger Street<br>Blacksburg, VA 24061<br>Email: <a href="mailto:iliescu@vt.edu">iliescu@vt.edu</a></address>
 </div>
 </div>
 </section>
@@ -275,6 +286,7 @@ setTimeout(()=>{if(v.paused)swap()},2500);
 }
 
 const P=[
+{y:2026,t:"Galerkin Reduced Order Models for Incompressible Flows",a:"O. San, C. Mou, F. Ballarin, T. Iliescu",v:"Book in preparation; first two chapters available online",k:"book",l:[["Book website","https://www.groms4iflows.org/"]]},
 {y:2026,t:"A two-level domain decomposition reduced order model",a:"M. R. B. Mizan, K. Fu, R. De Vita, T. Iliescu",v:"arXiv:2612.18708",k:"dd",l:[["arXiv","https://arxiv.org/abs/2612.18708"],["PDF","https://arxiv.org/pdf/2612.18708"]]},
 {y:2026,t:"Machine learning prediction of vaginal tissue tears using finite element simulations informed by planar biaxial testing",a:"Zakeri, Krometis, T. Iliescu, R. De Vita",v:"Annals of Biomedical Engineering 54, 3155–3174",k:"bio",l:[["Paper","https://doi.org/10.1007/s10439-026-04055-3"]]},
 {y:2025,t:"Residual-based data-driven variational multiscale reduced order models for parameter-dependent problems",a:"B. Koc, S. Rubino, T. Chacón Rebollo, T. Iliescu",v:"Computational and Applied Mathematics 44, 308",k:"closure",l:[["Paper","https://doi.org/10.1007/s40314-025-03273-0"]]},
@@ -284,7 +296,7 @@ const P=[
 {y:2021,t:"Data-driven variational multiscale reduced order models",a:"C. Mou, B. Koc, O. San, L. G. Rebholz, T. Iliescu",v:"Computer Methods in Applied Mechanics and Engineering 373, 113470",k:"closure",l:[["arXiv","https://arxiv.org/abs/2002.06457"]]},
 {y:2020,t:"Data-driven correction reduced order models for the quasi-geostrophic equations: a numerical investigation",a:"C. Mou, H. Liu, D. R. Wells, T. Iliescu",v:"International Journal of Computational Fluid Dynamics 34(2), 147–159",k:"closure",l:[["Paper","https://doi.org/10.1080/10618562.2020.1723556"]]}
 ];
-const T=[["all","All"],["closure","Closure modeling and numerical stabilization"],["ml","Multifidelity modeling and scientific ML"],["dd","Domain decomposition"],["bio","Biomedical"]];
+const T=[["all","All"],["book","Books"],["closure","Closure modeling and numerical stabilization"],["ml","Multifidelity modeling and scientific ML"],["dd","Domain decomposition"],["bio","Biomedical"]];
 let cur="all";
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const chips=document.getElementById("chips"),list=document.getElementById("pubs");
